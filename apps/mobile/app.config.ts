@@ -1,10 +1,10 @@
 import type { ExpoConfig } from "expo/config";
 import { createSeoriExpoPlugins } from "@seorilabs/expo-release-plugin";
 
-const APP_NAME = process.env.EXPO_PUBLIC_APP_NAME || "AdApp Starter";
-const APP_SLUG = process.env.EXPO_PUBLIC_APP_SLUG || "ad-app-starter";
-const ANDROID_PACKAGE = process.env.EXPO_PUBLIC_ANDROID_PACKAGE || "com.seorilabs.adappstarter";
-const IOS_BUNDLE_ID = process.env.EXPO_PUBLIC_IOS_BUNDLE_ID || "com.seorilabs.adappstarter";
+const APP_NAME = process.env.EXPO_PUBLIC_APP_NAME || "CutList & Offcut";
+const APP_SLUG = process.env.EXPO_PUBLIC_APP_SLUG || "cutlist-offcut";
+const ANDROID_PACKAGE = process.env.EXPO_PUBLIC_ANDROID_PACKAGE || "com.seorilabs.cutlistoffcut";
+const IOS_BUNDLE_ID = process.env.EXPO_PUBLIC_IOS_BUNDLE_ID || "com.seorilabs.cutlistoffcut";
 
 const config: ExpoConfig = {
   name: APP_NAME,

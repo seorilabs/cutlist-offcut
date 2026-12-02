@@ -1,0 +1,30 @@
+{
+  "developerAccountRole": "legacy_personal_ad_portfolio",
+  "expectedDeveloperAccountId": "5547060480954653351",
+  "packageName": "com.seorilabs.cutlistoffcut",
+  "defaultLanguage": "en-US",
+  "appName": {
+    "en": "CutList & Offcut",
+    "ko": "확정 필요"
+  },
+  "contact": {
+    "email": "cs@seorilabs.com",
+    "website": "https://www.seorilabs.com"
+  },
+  "privacyPolicyUrl": "https://www.seorilabs.com/privacy/",
+  "monetization": {
+    "playBilling": false,
+    "ads": true,
+    "adNetwork": "AdMob + Open Bidding Mediation",
+    "umpConsent": true
+  },
+  "release": {
+    "track": "internal",
+    "artifact": "apps/mobile/android/app/build/outputs/bundle/release/app-release.aab"
+  },
+  "policy": {
+    "dataSafety": "확정 필요",
+    "contentRating": "확정 필요",
+    "targetAudience": "18+"
+  }
+}
