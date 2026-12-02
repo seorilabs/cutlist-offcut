@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Text, View, type DimensionValue } from "react-native";
+import { Image, Text, View, type DimensionValue } from "react-native";
 import { findResize, formatMeasure, parseMeasure, type Axis, type Completion, type CutInput, type CutPlan, type Offcut, type SheetPlan, type Unit } from "@seorilabs/product-core";
 import { Action, Card, Choice, Copy, Field, ui, useColors, type Translate } from "./controls";
 import { convertUnits, dimension, MATERIALS, newPart, type Draft, type Job, type OffcutDraft, type PartDraft } from "./draft";
@@ -79,6 +79,9 @@ function Diagram({ sheet, t }: { sheet: SheetPlan; t: Translate }) {
     aspectRatio: Math.min(5, Math.max(0.4, sheet.length / sheet.width)), width: "100%",
     backgroundColor: c.bg, borderColor: c.accent, borderWidth: 1, overflow: "hidden",
   }}>
+    <Image source={require("../assets/diagram-hatch.png")} resizeMode="repeat" style={{
+      position: "absolute", top: 0, left: 0, width: "100%", height: "100%", tintColor: c.line,
+    }} />
     {sheet.pieces.map((part, i) => <View key={i} style={{
       position: "absolute", left: proportion(part.x, sheet.length), top: proportion(part.y, sheet.width),
       width: proportion(part.length, sheet.length), height: proportion(part.width, sheet.width),
@@ -87,13 +90,26 @@ function Diagram({ sheet, t }: { sheet: SheetPlan; t: Translate }) {
       {part.length > sheet.length * 0.055 && part.width > sheet.width * 0.055
         ? <Text allowFontScaling={false} style={{ color: c.ink, fontSize: 11, fontWeight: "700" }}>{i + 1}</Text> : null}
     </View>)}
-    {sheet.cuts.map((step, i) => <View key={i} style={step.axis === "length" ? {
-      position: "absolute", left: proportion(step.at, sheet.length), top: proportion(step.from, sheet.width),
-      height: proportion(step.to - step.from, sheet.width), width: 1, backgroundColor: c.accent,
-    } : {
-      position: "absolute", top: proportion(step.at, sheet.width), left: proportion(step.from, sheet.length),
-      width: proportion(step.to - step.from, sheet.length), height: 1, backgroundColor: c.accent,
-    }} />)}
+    {sheet.cuts.map((step, i) => {
+      const vertical = step.axis === "length";
+      const position = vertical ? {
+        left: proportion(step.at, sheet.length), top: proportion(step.from, sheet.width),
+        height: proportion(step.to - step.from, sheet.width), width: 1,
+      } : {
+        top: proportion(step.at, sheet.width), left: proportion(step.from, sheet.length),
+        width: proportion(step.to - step.from, sheet.length), height: 1,
+      };
+      return <View key={i} style={{ position: "absolute", backgroundColor: c.accent, ...position }}>
+        <View style={{
+          position: "absolute", top: vertical ? "50%" : -8, left: vertical ? -8 : "50%",
+          width: 17, height: 17, borderRadius: 9, borderWidth: 1, borderColor: c.accent,
+          backgroundColor: c.paper, alignItems: "center", justifyContent: "center",
+          transform: vertical ? [{ translateY: -8 }] : [{ translateX: -8 }],
+        }}>
+          <Text allowFontScaling={false} style={{ color: c.ink, fontSize: 10, fontWeight: "700" }}>{i + 1}</Text>
+        </View>
+      </View>;
+    })}
   </View>;
 }
 

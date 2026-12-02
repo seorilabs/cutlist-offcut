@@ -35,6 +35,9 @@ function WorkshopScreen() {
   const job = projects.find(project => project.id === id);
   const activeStocks = job?.demo ? [demoOffcut] : offcuts;
   const selectedInput = job ? toCutInput(job.draft, activeStocks, t("part")) : null;
+  const canCompare = Boolean(job?.plan?.newSheets && !job.plan.unplaced.length && selectedInput
+    && selectedInput.parts.some(part => part.quantity === 1)
+    && activeStocks.some(stock => stock.material === selectedInput.material && stock.thickness === selectedInput.thickness));
 
   function changeScreen(next: Screen) {
     setInvalid(false);
@@ -219,9 +222,8 @@ function WorkshopScreen() {
           })}</Copy>)}
           {!job.completed ? <>
             <Action label={t("edit")} onPress={() => { setDraft(job.draft); changeScreen("project-editor"); }} />
-            {job.plan.newSheets > 0 && !job.plan.unplaced.length ?
-              <Action label={t("resize")} testID="compare" onPress={() => changeScreen("resize")} /> : null}
-            {!job.plan.unplaced.length ? <Action variant="primary" label={t("completion")} testID="finish" onPress={() => changeScreen("completion")} /> : null}
+            {canCompare ? <Action variant="primary" label={t("resize")} testID="compare" onPress={() => changeScreen("resize")} /> : null}
+            {!job.plan.unplaced.length ? <Action variant={canCompare ? "secondary" : "primary"} label={t("completion")} testID="finish" onPress={() => changeScreen("completion")} /> : null}
           </> : null}
         </> : null}
         {screen === "resize" && job?.plan && selectedInput ?
