@@ -73,7 +73,7 @@ export const displaySize = (length: number, width: number, unit: Unit) =>
 
 const proportion = (value: number, total: number): DimensionValue => `${100 * value / total}%`;
 
-function Diagram({ sheet, t }: { sheet: SheetPlan; t: Translate }) {
+function Diagram({ sheet, t, compact = false }: { sheet: SheetPlan; t: Translate; compact?: boolean }) {
   const c = useColors();
   return <View accessible accessibilityRole="image" accessibilityLabel={t("diagram")} style={{
     aspectRatio: Math.min(5, Math.max(0.4, sheet.length / sheet.width)), width: "100%",
@@ -87,7 +87,7 @@ function Diagram({ sheet, t }: { sheet: SheetPlan; t: Translate }) {
       width: proportion(part.length, sheet.length), height: proportion(part.width, sheet.width),
       backgroundColor: c.soft, borderColor: c.accent, borderWidth: 1, justifyContent: "center", alignItems: "center", overflow: "hidden",
     }}>
-      {part.length > sheet.length * 0.055 && part.width > sheet.width * 0.055
+      {!compact && part.length > sheet.length * 0.055 && part.width > sheet.width * 0.055
         ? <Text allowFontScaling={false} style={{ color: c.ink, fontSize: 11, fontWeight: "700" }}>{i + 1}</Text> : null}
     </View>)}
     {sheet.cuts.map((step, i) => {
@@ -171,7 +171,7 @@ export function ResizeScreen({ job, input, apply, t }: {
           <Copy tone="muted">{t("new-sheets")}</Copy>
           <Copy>{formatMeasure(part[axis], unit)} {t(unit)}</Copy>
           {job.plan?.sheets.find(sheet => sheet.pieces.some(piece => piece.partId === part.id)) ?
-            <Diagram sheet={job.plan.sheets.find(sheet => sheet.pieces.some(piece => piece.partId === part.id))!} t={t} /> : null}
+            <Diagram sheet={job.plan.sheets.find(sheet => sheet.pieces.some(piece => piece.partId === part.id))!} t={t} compact /> : null}
         </Card></View>
         <View style={ui.grow}><Card selected>
           <Copy tone="label">{t("alternative")}</Copy>
@@ -179,7 +179,7 @@ export function ResizeScreen({ job, input, apply, t }: {
           <Copy tone="muted">{t("new-sheets")}</Copy>
           <Copy>{formatMeasure(alternative.measure, unit)} {t(unit)}</Copy>
           {alternative.plan.sheets.filter(sheet => sheet.pieces.some(piece => piece.partId === part.id)).map(sheet =>
-            <View key={sheet.stockId} style={ui.stack}><Diagram sheet={sheet} t={t} /><Copy>{sheet.location}</Copy></View>)}
+            <View key={sheet.stockId} style={ui.stack}><Diagram sheet={sheet} t={t} compact /><Copy>{sheet.location}</Copy></View>)}
         </Card></View>
       </View>
       <Action variant="primary" label={t("apply-alternative")} testID="apply-alternative" onPress={() => apply(axis, partId, alternative.measure, alternative.plan)} />
