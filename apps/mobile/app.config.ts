@@ -17,7 +17,7 @@ const config: ExpoConfig = {
     package: ANDROID_PACKAGE,
     adaptiveIcon: {
       foregroundImage: "./assets/adaptive-icon.png",
-      backgroundColor: "#0F172A",
+      backgroundColor: "#18383B",
     },
     blockedPermissions: [
       "android.permission.RECORD_AUDIO",
@@ -35,7 +35,7 @@ const config: ExpoConfig = {
     },
   },
   plugins: createSeoriExpoPlugins({
-    splashBackgroundColor: "#0F172A",
+    splashBackgroundColor: "#18383B",
     splashImage: "./assets/splash-icon.png",
     adMobAndroidAppId: process.env.EXPO_PUBLIC_ADMOB_ANDROID_APP_ID,
     adMobIosAppId: process.env.EXPO_PUBLIC_ADMOB_IOS_APP_ID,

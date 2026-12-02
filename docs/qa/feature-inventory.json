@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "features": [
+    { "id": "project-draft-and-units", "core": true, "paths": ["apps/mobile/src/draft.ts", "packages/product-core/src/measure.ts"] },
+    { "id": "cut-layout-and-sequence", "core": true, "paths": ["packages/product-core/src/layout.ts", "apps/mobile/src/screens.tsx"] },
+    { "id": "offcut-inventory-and-resize", "core": true, "paths": ["packages/product-core/src/layout.ts", "apps/mobile/src/screens.tsx"] },
+    { "id": "cut-completion-and-local-data", "core": true, "foundation": true, "paths": ["packages/product-core/src/workshop.ts", "apps/mobile/src/useWorkshop.ts", "apps/mobile/src/platform/runtime.tsx"] },
+    { "id": "startup-localization-and-settings", "core": true, "foundation": true, "paths": ["apps/mobile/assets/**", "apps/mobile/app.config.ts", "apps/mobile/src/i18n/**", "apps/mobile/src/platform/runtime.tsx"] },
+    { "id": "project-list-ads", "core": true, "foundation": true, "paths": ["apps/mobile/src/platform/runtime.tsx", "apps/mobile/app.config.ts"] }
+  ]
+}

@@ -1,10 +1,7 @@
-# 제품 기획서 (Product Spec)
+# CutList & Offcut
 
-- 앱 식별자(slug): `확정 필요`
-- 영문 앱 이름 (기본): `확정 필요`
-- 한글 앱 이름: `확정 필요`
-- 핵심 해결 과제(Core Job): `확정 필요`
-- 타깃 ASO 영어 키워드 3개: `확정 필요`
-- 운영 지속성(OPS): 오프라인 우선, 외부 API 의존 없음, 월 수작업 데이터 갱신 0건
-- 대체 수단 대비 우위: `확정 필요`
-- 독립성 확인(기존 사내 앱과 겹치지 않는 도메인·UI·데이터 구조): `확정 필요`
+`cutlist-offcut` · `com.seorilabs.cutlistoffcut`
+
+합판과 MDF 등 직사각형 판재를 재단하기 전에 필요한 판재 수와 절단 순서를 확인한다. 자투리의 치수와 위치를 등록하면 같은 재질·두께에서 다시 사용한다. 부품 치수 하나에 허용 최솟값을 입력해 구매할 판재를 줄일 수 있는 선택지를 비교한다.
+
+핵심 흐름, 저장과 복구, 화면과 인수조건은 [v1 설계](../design/cutlist-offcut-v1/design.md)에 따른다. Google Play의 영어 검색 문구는 `cut list optimizer`, `plywood cut calculator`, `wood offcut inventory`를 기준으로 한다.

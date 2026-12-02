@@ -3,26 +3,81 @@
   "expectedDeveloperAccountId": "5547060480954653351",
   "packageName": "com.seorilabs.cutlistoffcut",
   "defaultLanguage": "en-US",
-  "appName": {
-    "en": "CutList & Offcut",
-    "ko": "확정 필요"
-  },
-  "contact": {
-    "email": "cs@seorilabs.com",
-    "website": "https://www.seorilabs.com"
-  },
   "privacyPolicyUrl": "https://www.seorilabs.com/privacy/",
   "monetization": {
     "playBilling": false,
     "ads": true,
-    "adNetwork": "AdMob + Open Bidding Mediation",
+    "adNetwork": "Google AdMob",
     "umpConsent": true
   },
   "release": {
     "track": "internal",
     "artifact": "apps/mobile/android/app/build/outputs/bundle/release/app-release.aab"
   },
-  "policy": {
+  "appType": "app",
+  "freeOrPaid": "free",
+  "contactEmail": "cs@seorilabs.com",
+  "contactWebsite": "https://www.seorilabs.com",
+  "storeListing": {
+    "appName": {
+      "de-DE": "CutList & Offcut",
+      "en-US": "CutList & Offcut: Cut Planner",
+      "es-ES": "CutList & Offcut",
+      "fr-FR": "CutList & Offcut",
+      "id": "CutList & Offcut",
+      "it-IT": "CutList & Offcut",
+      "ja-JP": "CutList & Offcut",
+      "ko-KR": "컷리스트 & 자투리",
+      "nl-NL": "CutList & Offcut",
+      "pl-PL": "CutList & Offcut",
+      "pt-BR": "CutList & Offcut",
+      "tr-TR": "CutList & Offcut",
+      "vi": "CutList & Offcut",
+      "zh-CN": "CutList & Offcut",
+      "zh-TW": "CutList & Offcut"
+    },
+    "shortDescription": {
+      "de-DE": "Plane gerade Zuschnitte, vergleiche Maße und nutze Reststücke.",
+      "en-US": "Plan straight sheet cuts, compare sizes and reuse plywood offcuts.",
+      "es-ES": "Planifica cortes rectos, compara medidas y reutiliza retales.",
+      "fr-FR": "Planifiez vos coupes, comparez les dimensions et réutilisez les chutes.",
+      "id": "Rencanakan potongan lurus, bandingkan ukuran, dan pakai sisa papan.",
+      "it-IT": "Pianifica tagli diritti, confronta misure e riutilizza i ritagli.",
+      "ja-JP": "板材の直線カットを計画し、端材を再利用できる寸法を比較。",
+      "ko-KR": "판재 재단을 계획하고 치수를 비교해 보관 중인 자투리를 다시 쓰세요.",
+      "nl-NL": "Plan rechte zaagsneden, vergelijk maten en hergebruik reststukken.",
+      "pl-PL": "Planuj proste cięcia, porównuj wymiary i wykorzystuj resztki płyt.",
+      "pt-BR": "Planeje cortes retos, compare medidas e reaproveite sobras de chapas.",
+      "tr-TR": "Düz kesimleri planla, ölçüleri karşılaştır ve artan parçaları kullan.",
+      "vi": "Lập sơ đồ cắt thẳng, so sánh kích thước và tận dụng gỗ thừa.",
+      "zh-CN": "规划板材直线裁切，比较尺寸并利用已有余料。",
+      "zh-TW": "規劃板材直線裁切、比較尺寸，並利用現有餘料。"
+    },
+    "fullDescription": {
+      "de-DE": "Gib Teile, Plattenmaße, Schnittfuge und Faserrichtung ein. Die App zeigt Zuschnittdiagramme und Schnittfolgen. Erfasse Reststücke mit Material, Größe und Lagerort. Wenn ein Teil etwas kleiner sein darf, vergleiche deinen Plan mit einer Variante, die weniger neue Platten benötigt. Nach dem Zuschnitt entscheidest du, welche Reste du behältst. Berechnung und Speicherung funktionieren offline.",
+      "en-US": "Enter your parts, sheet size, blade kerf and grain direction to see a cutting diagram and the cut sequence. Record offcuts by size, material and storage location. If one part can be smaller, compare the original plan with an alternative that needs fewer new sheets. Confirm the cuts and choose which leftovers to keep. Planning and storage work offline.",
+      "es-ES": "Introduce las piezas, las medidas del tablero, el ancho de corte y el sentido de la veta para ver el plano y el orden de los cortes. Registra cada retal con su tamaño, material y ubicación. Si una pieza puede ser menor, compara el plano inicial con otro que use menos tableros nuevos. Elige qué retales guardar después del corte. El cálculo y el almacenamiento funcionan sin conexión.",
+      "fr-FR": "Saisissez les pièces, les dimensions du panneau, le trait de scie et le sens du fil pour afficher le schéma et l’ordre des coupes. Notez les dimensions, le matériau et le rangement de vos chutes. Si une pièce peut être plus petite, comparez le plan initial à une variante qui demande moins de panneaux neufs. Choisissez les chutes à conserver après la coupe. Le calcul et la sauvegarde fonctionnent hors ligne.",
+      "id": "Masukkan ukuran komponen, ukuran papan, lebar mata gergaji, serta arah serat untuk melihat diagram dan urutan potong. Catat ukuran, bahan, dan lokasi sisa papan. Jika satu komponen bisa lebih kecil, bandingkan rencana awal dengan opsi yang membutuhkan lebih sedikit papan baru. Setelah memotong, pilih sisa yang akan disimpan. Perhitungan dan penyimpanan berfungsi offline.",
+      "it-IT": "Inserisci i pezzi, le misure del pannello, la larghezza di taglio e la venatura per vedere schema e sequenza. Registra misure, materiale e posizione dei ritagli. Se un pezzo può essere più piccolo, confronta il piano originale con un’opzione che richiede meno pannelli nuovi. Dopo il taglio, scegli quali ritagli conservare. Calcolo e salvataggio funzionano offline.",
+      "ja-JP": "部材の寸法、板材のサイズ、切り幅、木目の方向を入力して、カット図と順序を確認します。端材は寸法、材質、保管場所で記録できます。部材を小さくできる場合、新しい板材を減らせる案を元の計画と比較できます。カット後は残す端材を選んでください。計算と保存はオフラインで使えます。",
+      "ko-KR": "부품과 판재 치수, 톱날 폭, 나뭇결 방향을 입력하면 재단 도면과 절단 순서를 볼 수 있습니다. 자투리의 치수와 재질, 보관 위치를 기록하세요. 부품 하나의 치수를 줄일 수 있을 때 새 판재가 덜 필요한 안을 원안과 비교합니다. 작업 뒤 보관할 조각을 선택해 재고에 넣으세요. 계산과 저장은 오프라인에서 작동합니다.",
+      "nl-NL": "Voer de onderdelen, plaatmaten, zaagbreedte en nerfrichting in om de zaagtekening en zaagvolgorde te zien. Bewaar de afmetingen, het materiaal en de ligging van reststukken. Als een onderdeel kleiner mag, vergelijk je je plan met een optie die minder nieuwe platen nodig heeft. Kies na het zagen wat je wilt bewaren. Berekenen en opslaan kan offline.",
+      "pl-PL": "Wprowadź elementy, wymiary płyty, szerokość rzazu i kierunek słojów, by zobaczyć schemat i kolejność cięć. Zapisuj wymiary, materiał i lokalizację resztek. Jeśli element może być mniejszy, porównaj pierwotny plan z wariantem zużywającym mniej nowych płyt. Po cięciu wybierz resztki do zachowania. Obliczanie i zapis działają offline.",
+      "pt-BR": "Informe as peças, o tamanho da chapa, a largura do corte e o sentido do veio para ver o diagrama e a ordem dos cortes. Registre dimensões, material e local de cada sobra. Se uma peça puder ser menor, compare o plano original a uma opção que usa menos chapas novas. Depois dos cortes, escolha quais sobras guardar. O cálculo e o armazenamento funcionam offline.",
+      "tr-TR": "Kesim çizimini ve sırasını görmek için parçaları, levha boyutunu, kesim genişliğini ve lif yönünü gir. Artan parçaları ebat, malzeme ve saklama yeriyle kaydet. Bir parça küçülebiliyorsa, ilk planı daha az yeni levha gerektiren bir seçenekle karşılaştır. Kesimden sonra saklanacak parçaları seç. Hesaplama ve kayıt çevrimdışı çalışır.",
+      "vi": "Nhập kích thước chi tiết, kích thước tấm, bề rộng đường cắt và hướng vân để xem sơ đồ và thứ tự cắt. Ghi lại kích thước, vật liệu và nơi cất gỗ thừa. Nếu một chi tiết có thể nhỏ hơn, hãy so sánh sơ đồ ban đầu với phương án dùng ít tấm mới hơn. Sau khi cắt, chọn những mảnh cần giữ. Có thể tính toán và lưu khi không có mạng.",
+      "zh-CN": "输入部件尺寸、板材规格、锯缝和木纹方向，即可查看裁切图和裁切顺序。记录余料的尺寸、材料和存放位置。如果某个部件可以缩小，比较原方案和需要更少新板材的调整方案。完成裁切后选择保留的余料。计算和保存可离线使用。",
+      "zh-TW": "輸入零件尺寸、板材規格、鋸縫和木紋方向，即可查看裁切圖和裁切順序。記錄餘料的尺寸、材料和存放位置。如果某個零件可以縮小，請比較原方案和需要更少新板材的調整方案。完成裁切後選擇要保留的餘料。計算和儲存可離線使用。"
+    }
+  },
+  "assets": {
+    "playIcon": "play-store/assets/icon-512.png",
+    "featureGraphic": "확정 필요",
+    "phoneScreenshots": []
+  },
+  "contentDeclarations": {
+    "ads": "yes",
     "dataSafety": "확정 필요",
     "contentRating": "확정 필요",
     "targetAudience": "18+"
