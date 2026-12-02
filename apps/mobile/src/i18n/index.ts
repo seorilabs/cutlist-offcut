@@ -1,7 +1,7 @@
 import {
   createAppTranslator,
   detectDeviceLocale,
-} from "@seorilabs/app-mobile-kit";
+} from "../platform/runtime";
 import type { SupportedLocale, TranslationCatalog } from "@seorilabs/product-core";
 
 import en from "./locales/en.json";

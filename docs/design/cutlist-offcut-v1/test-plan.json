@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "level": "L3",
+  "baseline": null,
+  "redesign": true,
+  "environments": ["dev"],
+  "changedFeatures": [
+    "project-draft-and-units",
+    "cut-layout-and-sequence",
+    "offcut-inventory-and-resize",
+    "cut-completion-and-local-data",
+    "startup-localization-and-settings",
+    "project-list-ads"
+  ],
+  "foundationRerun": false,
+  "floorOverrides": [],
+  "release": {
+    "markets": ["google-play"],
+    "until": "public",
+    "rollout": 1
+  }
+}
