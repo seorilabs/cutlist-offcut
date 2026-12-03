@@ -12,8 +12,10 @@ export function useRuntime(onHydrate: (storage: KeyValueStoragePort) => Promise<
 
 export function ProjectBanner({ allowed }: { allowed: boolean }) {
   // Expo inlines public build variables in app code.
-  const unitId = __DEV__ || Platform.OS !== "android"
-    ? undefined
-    : process.env.EXPO_PUBLIC_ADMOB_ANDROID_BANNER_ID?.trim() || undefined;
+  const useProductionBanner = !__DEV__ && Platform.OS === "android";
+  const unitId = useProductionBanner
+    ? process.env.EXPO_PUBLIC_ADMOB_ANDROID_BANNER_ID?.trim()
+    : undefined;
+  if (useProductionBanner && !unitId) return null;
   return <AnchoredBanner canRequestAds={allowed} unitId={unitId} />;
 }
