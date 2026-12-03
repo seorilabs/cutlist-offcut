@@ -7,10 +7,11 @@ import { Action, Card, ColorProvider, Copy, Field, ui, useColors } from "./contr
 import { demoOffcut, dimension, makeId, newDraft, offcutToDraft, sampleDraft, toCutInput, type Draft, type Job, type OffcutDraft } from "./draft";
 import { createTranslator, detectDeviceLocale } from "./i18n";
 import { ProjectBanner, useRuntime } from "./platform/runtime";
+import { privacyPolicyUrl } from "./privacy-policy.json";
 import { FinishScreen, OffcutRow, PlanSummary, ProjectEditor, ResizeScreen, StockFields } from "./screens";
 import { useWorkshop } from "./useWorkshop";
 
-const PRIVACY = "https://www.seorilabs.com/en/apps/cutlist-offcut/privacy/";
+const PRIVACY_POLICY_URL = process.env.EXPO_PUBLIC_PRIVACY_POLICY_URL || privacyPolicyUrl;
 
 type Tab = "projects" | "offcuts" | "settings";
 type Screen = Tab | "project-editor" | "offcut-editor" | "plan" | "resize" | "completion";
@@ -193,7 +194,7 @@ function WorkshopScreen() {
         {screen === "settings" ? <>
           {runtime.consent.isPrivacyOptionsRequired ? <Action label={t("privacy-options")} onPress={() => void setting(runtime.openPrivacyOptions)} /> : null}
           <Action label={t("backup")} testID="backup" onPress={() => void setting(runtime.exportLocalBackup)} />
-          <Action label={t("privacy")} onPress={() => void setting(() => Linking.openURL(PRIVACY))} />
+          <Action label={t("privacy")} onPress={() => void setting(() => Linking.openURL(PRIVACY_POLICY_URL))} />
           <Action label={t("support")} onPress={() => void setting(() => Linking.openURL("mailto:cs@seorilabs.com"))} />
           {confirmDelete ? <Card>
             <Copy>{t("delete-warning")}</Copy>

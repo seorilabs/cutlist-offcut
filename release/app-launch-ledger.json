@@ -13,7 +13,7 @@
   },
   "ledger": {
     "createdAt": "2026-12-02T13:46:35Z",
-    "updatedAt": "2026-12-02T13:46:35Z",
+    "updatedAt": "2026-12-03T02:16:14Z",
     "currentReleaseLedger": null
   },
   "sections": {
@@ -1086,13 +1086,24 @@
           ],
           "reviewCadence": "per_release",
           "status": "pending",
-          "value": "확정 필요",
+          "value": "Google Mobile Ads SDK 25.5.0의 데이터 공개 문서와 라이브러리 매니페스트 AD_ID를 확인했다.",
           "owner": null,
-          "evidence": [],
-          "checkedAt": null,
+          "evidence": [
+            {
+              "kind": "public",
+              "ref": "https://developers.google.com/admob/android/privacy/play-data-disclosure",
+              "observedAt": "2026-12-03T02:16:14Z"
+            },
+            {
+              "kind": "console",
+              "ref": "https://play.google.com/console/u/0/developers/5547060480954653351/app/4976276781212067584/app-content/data-privacy-security",
+              "observedAt": "2026-12-03T02:16:14Z"
+            }
+          ],
+          "checkedAt": "2026-12-03T02:16:14Z",
           "reviewBy": null,
           "blocker": null,
-          "notes": null
+          "notes": "서명된 Android 번들의 병합 매니페스트와 SDK 구성을 확인한 뒤 완료한다."
         },
         {
           "id": "policy.public_pages",
@@ -1101,14 +1112,35 @@
             "all"
           ],
           "reviewCadence": "per_release",
-          "status": "pending",
-          "value": "확정 필요",
+          "status": "pass",
+          "value": "영어·한국어 앱 전용 개인정보처리방침과 공통 약관 및 지원 페이지 HTTP 200",
           "owner": null,
-          "evidence": [],
-          "checkedAt": null,
+          "evidence": [
+            {
+              "kind": "public",
+              "ref": "https://www.seorilabs.com/en/apps/cutlist-offcut/privacy/",
+              "observedAt": "2026-12-03T02:16:14Z"
+            },
+            {
+              "kind": "public",
+              "ref": "https://www.seorilabs.com/apps/cutlist-offcut/privacy/",
+              "observedAt": "2026-12-03T02:16:14Z"
+            },
+            {
+              "kind": "public",
+              "ref": "https://www.seorilabs.com/terms/",
+              "observedAt": "2026-12-03T02:16:14Z"
+            },
+            {
+              "kind": "public",
+              "ref": "https://www.seorilabs.com/support/",
+              "observedAt": "2026-12-03T02:16:14Z"
+            }
+          ],
+          "checkedAt": "2026-12-03T02:16:14Z",
           "reviewBy": null,
           "blocker": null,
-          "notes": null
+          "notes": "계정 생성이 없어 전용 계정 삭제 페이지가 필요하지 않다."
         },
         {
           "id": "policy.account_deletion_export",
@@ -1150,13 +1182,24 @@
           ],
           "reviewCadence": "per_release",
           "status": "pending",
-          "value": "확정 필요",
+          "value": "Play 앱 콘텐츠 신고를 저장했다. IARC 한국 3세 이상, ESRB Everyone, PEGI 3. 타겟층은 18세 이상.",
           "owner": null,
-          "evidence": [],
-          "checkedAt": null,
+          "evidence": [
+            {
+              "kind": "console",
+              "ref": "https://play.google.com/console/u/0/developers/5547060480954653351/app/4976276781212067584/app-content/overview",
+              "observedAt": "2026-12-03T02:16:14Z"
+            },
+            {
+              "kind": "console",
+              "ref": "https://play.google.com/console/u/0/developers/5547060480954653351/app/4976276781212067584/app-content/content-rating-overview",
+              "observedAt": "2026-12-03T02:16:14Z"
+            }
+          ],
+          "checkedAt": "2026-12-03T02:16:14Z",
           "reviewBy": null,
           "blocker": null,
-          "notes": null
+          "notes": "프로덕션 대상 국가와 서명 후보에서의 정책 대조는 출시 전에 확인한다."
         },
         {
           "id": "policy.apple_declarations",
