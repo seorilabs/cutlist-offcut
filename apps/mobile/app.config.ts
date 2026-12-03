@@ -43,7 +43,8 @@ const config: ExpoConfig = {
   extra: {
     appSlug: APP_SLUG,
     privacyPolicyUrl:
-      process.env.EXPO_PUBLIC_PRIVACY_POLICY_URL || "https://www.seorilabs.com/privacy/",
+      process.env.EXPO_PUBLIC_PRIVACY_POLICY_URL ||
+      "https://www.seorilabs.com/en/apps/cutlist-offcut/privacy/",
     supportEmail: "cs@seorilabs.com",
   },
 };

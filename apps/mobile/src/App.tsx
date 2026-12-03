@@ -10,7 +10,7 @@ import { ProjectBanner, useRuntime } from "./platform/runtime";
 import { FinishScreen, OffcutRow, PlanSummary, ProjectEditor, ResizeScreen, StockFields } from "./screens";
 import { useWorkshop } from "./useWorkshop";
 
-const PRIVACY = "https://www.seorilabs.com/privacy/";
+const PRIVACY = "https://www.seorilabs.com/en/apps/cutlist-offcut/privacy/";
 
 type Tab = "projects" | "offcuts" | "settings";
 type Screen = Tab | "project-editor" | "offcut-editor" | "plan" | "resize" | "completion";
