@@ -1,5 +1,6 @@
 import type { ExpoConfig } from "expo/config";
 import { createSeoriExpoPlugins } from "@seorilabs/expo-release-plugin";
+import { privacyPolicyUrl } from "./src/privacy-policy.json";
 
 const APP_NAME = process.env.EXPO_PUBLIC_APP_NAME || "CutList & Offcut";
 const APP_SLUG = process.env.EXPO_PUBLIC_APP_SLUG || "cutlist-offcut";
@@ -42,8 +43,7 @@ const config: ExpoConfig = {
   }),
   extra: {
     appSlug: APP_SLUG,
-    privacyPolicyUrl:
-      process.env.EXPO_PUBLIC_PRIVACY_POLICY_URL || "https://www.seorilabs.com/privacy/",
+    privacyPolicyUrl: process.env.EXPO_PUBLIC_PRIVACY_POLICY_URL || privacyPolicyUrl,
     supportEmail: "cs@seorilabs.com",
   },
 };
